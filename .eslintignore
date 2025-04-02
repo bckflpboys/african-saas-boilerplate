@@ -1,0 +1,4 @@
+app/admin/blog/create/page.tsx
+app/admin/blog/edit/[id]/page.tsx
+app/admin/users/page.tsx
+app/api/auth/[...nextauth]/route.ts
